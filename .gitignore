@@ -1,0 +1,15 @@
+# Secrets
+.env
+.streamlit/secrets.toml
+*.key
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
